@@ -4,7 +4,7 @@ apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: {{ include "dvorah.fullname" . }}
-  namespace: {{ .Release.Namespace | default "firebolt-dvorah" }}
+  namespace: {{ .Release.Namespace | default "dvorah" }}
   labels:
     {{- include "dvorah.labels" . | nindent 4 }}
 spec:
